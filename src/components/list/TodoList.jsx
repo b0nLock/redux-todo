@@ -1,13 +1,14 @@
 import React from 'react'
 import '../../App.css'
 import TodoItem from '../item/TodoItem'
+import { useSelector } from 'react-redux'
 
-const TodoList = ({todos, toggleTodoComplete, removeTodo}) => {
+const TodoList = () => {
+  const todos = useSelector(state => state.todos.todos)
   return (
     <ul className='list'>
         {todos.map((todo) => (
-          <TodoItem key={todo.id} {...todo} 
-            toggleTodoComplete={toggleTodoComplete} removeTodo={removeTodo} />
+          <TodoItem key={todo.id} {...todo}  />
         ))}
     </ul>
   )
