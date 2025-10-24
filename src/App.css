@@ -4,3 +4,15 @@
   text-decoration: none;
   list-style: none;
 }
+
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.list {
+  padding: 10px 0;
+}
